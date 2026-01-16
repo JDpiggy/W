@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wild Mr. Wilson - Game</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            text-align: center;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+        p {
+            color: #666;
+            font-size: 16px;
+            margin-bottom: 30px;
+        }
+        .button {
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 16px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+        .info {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            font-size: 12px;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Wild Mr. Wilson</h1>
+        <p>Jump and dodge obstacles to survive! Built in C with Emscripten.</p>
+        <a href="index.html" class="button">Play Now</a>
+        <div class="info">
+            <p>If you're seeing this page, the game is being loaded. The game will start momentarily...</p>
+            <p>If it doesn't start, <a href="https://github.com" style="color: #667eea;">check the GitHub repository</a> for more information.</p>
+        </div>
+    </div>
+    <script>
+        // Check if this is the root index.html and redirect to game
+        setTimeout(() => {
+            // This will be replaced by game.html in the GitHub Pages build
+            if (window.location.pathname.endsWith('/') && !window.location.href.includes('index.html')) {
+                // We're at root, the game.html should be loaded
+            }
+        }, 100);
+    </script>
+</body>
+</html>

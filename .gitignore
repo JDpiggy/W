@@ -1,0 +1,29 @@
+# Build artifacts
+bin/
+out/
+*.o
+*.wasm
+*.wasm.o
+*.map
+*.html
+
+# Dependencies
+node_modules/
+emsdk-cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/settings.json
+.vscode/launch.json
+.vscode/*.log
+
+# Debug files
+.debug
+
+# Deployment
+deploy/
